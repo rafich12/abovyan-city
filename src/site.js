@@ -82,7 +82,14 @@ function render(){
  <section id="brand"><div class="wrap"><div><div class="tag">${labels[2]}</div><h2>${l('У каждого свой Абовян','Ամեն մեկի Աբովյանը','Everyone has an Abovyan')}</h2><p>${l('Для кого-то это партия в нарды во дворе. Для кого-то первый вид на Атис с балкона. Сердце на открытке объединяет эти маленькие личные истории.','Մեկի համար Աբովյանը բակում նարդի խաղալն է, մյուսի համար՝ պատշգամբից առաջին անգամ երևացող Հատիսը։ Բացիկի սիրտը միավորում է այս փոքրիկ պատմությունները։','For one person it’s a game of backgammon in the courtyard. For someone else it’s a first glimpse of Mount Hatis from a balcony. The heart on each postcard brings these small stories together.')}</p>
 </div><div class="footerart" aria-hidden="true">${seal('foot')}</div></div></section>
  </div><section class="wrap" id="catalog" hidden></section>
- </main><footer><div class="wrap"><a href="#credits">${sources()}</a><a href="#top" id="to-top">${l('Наверх','Վերև','Back to top')}${ic('arrow','up')}</a></div></footer>`;
+ </main><footer><div class="wrap">
+ <section id="contact" aria-labelledby="contact-heading">
+ <h2 id="contact-heading">${l('Связаться с нами','Կապ մեզ հետ','Contact us')}</h2>
+ <a href="https://www.instagram.com/abovyan.space/" target="_blank" rel="noopener noreferrer">
+ <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.6" cy="6.5" r="1.1" stroke="none" fill="currentColor"/></svg>
+ <span class="sr">Instagram </span>@abovyan.space ${ic('ext')}</a>
+ </section>
+ <a href="#credits">${sources()}</a><a href="#top" id="to-top">${l('Наверх','Վերև','Back to top')}${ic('arrow','up')}</a></div></footer>`;
  showCard();selectPlace(selected);setView(inStore);
 }
 function showCard(){

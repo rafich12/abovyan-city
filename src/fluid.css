@@ -181,3 +181,12 @@ footer .wrap{display:grid;grid-template-columns:1fr auto;gap:0.875rem;padding-bl
  .backstamp{display:none}
 }
 @media(min-width:1800px){html{font-size:clamp(100%,min(.89vw,1.55vh),400%)}}
+
+#contact h2{font-size:1.3rem;letter-spacing:-.025em;line-height:1.3}
+#contact a{gap:.55rem;margin-top:.2rem}
+#contact a svg:first-child{color:#cc4800}
+#contact a svg:last-child{width:1rem}
+@media(max-width:740px){
+ footer .wrap{display:grid;grid-template-columns:1fr auto;gap:1rem}
+ #contact{grid-column:1/-1;border-bottom:1px solid var(--line);padding-bottom:.75rem}
+}
